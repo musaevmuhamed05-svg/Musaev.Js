@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Speed Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⌨ Тест скорости печати</h1>
+    <p>Проверь свою скорость!</p>
+
+    <div class="settings">
+        <select id="duration">
+            <option value="30">30 секунд</option>
+            <option value="60" selected>60 секунд</option>
+            <option value="120">120 секунд</option>
+        </select>
+
+        <select id="language">
+            <option value="ru">Русский</option>
+            <option value="en">English</option>
+        </select>
+    </div>
+
+    <div class="stats">
+        <div>Скорость: <b id="wpm">0</b> WPM</div>
+        <div>Точность: <b id="accuracy">100</b>%</div>
+        <div>Время: <b id="time">60</b></div>
+        <div>Ошибки: <b id="errors">0</b></div>
+    </div>
+
+    <div id="textDisplay" class="text"></div>
+
+    <textarea id="input" placeholder="Начни печатать здесь..." spellcheck="false"></textarea>
+
+    <button onclick="restart()">Новый текст</button>
+
+    <h2>Рекорды</h2>
+    <div id="records"></div>
+
+    <h2>График скорости</h2>
+    <canvas id="chart" width="600" height="180"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
